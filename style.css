@@ -1,0 +1,72 @@
+.digite_1 {
+    color: gainsboro;
+    position: absolute;
+    font-size: 5vh;
+    top: 17vh;
+    right: 77vh;
+    z-index: 1;
+}
+
+.digite_2 {
+    position: absolute;
+    font-size: 3vh;
+    top: 30vh;
+    right: 74vh;
+}
+
+#botao {
+    z-index: 2;
+    position: relative;
+    right: -82vh;
+    top: 9vh;
+}
+
+#bloco {
+    position: relative;
+    color: transparent;
+    background: linear-gradient(to right, black);
+    display: block;
+    width: 450px;
+    height: 200px;
+    top: 15vh;
+    right: -60vh;
+    z-index: -1;
+    border-radius: 10px;
+}
+
+body {
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+    background-image: url(https://th.bing.com/th/id/R.28707fd917f32c8f6a80d3c33e54d8b6?rik=sUfs677Lowl9gg&riu=http%3a%2f%2ftudosobrecachorros.com.br%2fwp-content%2fuploads%2finnocent-puppy-eyes-1280x1024.jpg&ehk=5PqeHjVsGWwN9b38cTynD7HTMrFiQFv9eJ5s0H%2bGreo%3d&risl=&pid=ImgRaw&r=0);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-position: center;
+}
+
+@media (max-width: 480px) {
+    .digite_1 {
+        font-size: 4vh;
+        top: 10vh;
+        right: 10vw;
+    }
+
+    .digite_2 {
+        font-size: 3vh;
+        top: 20vh;
+        right: 10vw;
+    }
+
+    #botao {
+        right: 10vw;
+        top: 30vh;
+    }
+
+    #bloco {
+        width: 90%;
+        height: 150px;
+        right: auto;
+        left: 5%;
+    }
+}
